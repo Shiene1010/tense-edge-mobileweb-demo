@@ -1,0 +1,45 @@
+[
+  {
+    "id": "ball",
+    "target": "When I’m looking out of the window, he is playing with a ball.",
+    "start_image": "images/goal.webp",
+    "video": "images/goal.mp4",
+    "ssml": "<speak>When I’m looking out of the window, he is <emphasis>playing</emphasis> with a ball.</speak>",
+    "form": "is + playing",
+    "form_html": "When I’m looking out of the window,<br>he <u>is playing</u> with a ball.",
+    "form_note": "is + playing. 지금 하고 있어요."
+  },
+  {
+    "id": "bike",
+    "target": "When I’m looking out of the window, she is riding a bike.",
+    "start_image": "images/bike-start.webp",
+    "video": null,
+    "video_planned": "images/bike.mp4",
+    "ssml": "<speak>When I’m looking out of the window, she is <emphasis>riding</emphasis> a bike.</speak>",
+    "form": "is + riding",
+    "form_html": "When I’m looking out of the window,<br>she <u>is riding</u> a bike.",
+    "form_note": "is + riding. 지금 타고 있어요."
+  },
+  {
+    "id": "dog",
+    "target": "When I’m looking out of the window, they are walking a dog.",
+    "start_image": "images/dog-start.webp",
+    "video": null,
+    "video_planned": "images/dog.mp4",
+    "ssml": "<speak>When I’m looking out of the window, they are <emphasis>walking</emphasis> a dog.</speak>",
+    "form": "are + walking",
+    "form_html": "When I’m looking out of the window,<br>they <u>are walking</u> a dog.",
+    "form_note": "are + walking. 지금 산책하고 있어요."
+  },
+  {
+    "id": "rain",
+    "target": "When I’m looking out of the window, it is raining.",
+    "start_image": "images/rain-start.webp",
+    "video": null,
+    "video_planned": "images/rain.mp4",
+    "ssml": "<speak>When I’m looking out of the window, it is <emphasis>raining</emphasis>.</speak>",
+    "form": "is + raining",
+    "form_html": "When I’m looking out of the window,<br>it <u>is raining</u>.",
+    "form_note": "is + raining. 지금 비가 오고 있어요."
+  }
+]
